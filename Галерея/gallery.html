@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простейшая галерея изображений</title>
+    <script>
+        //массив с изображениями
+        var array = new Array (
+        "этоя.jpg",  
+        "марципан.jpg",
+        "нгикот.jpg"
+        );
+        var i = 0;
+        //функция для смены изображений влево
+        function left() {
+            var image = document.getElementById("rotatorbutton");
+            i--;
+            if (i<0) i = array.length - 1;
+            image.src = array[i];
+        }
+        //функция для смены изображений вправо
+        function right() {
+            var image = document.getElementById("rotatorbutton");
+            i++;
+            if (i == array.length) i = 0;
+            image.src = array[i];
+        }
+        </script>
+</head>
+<body>
+    <style type="text/css">
+        h2 {
+            color:#530606;
+        }
+        body{
+                  background-image: url('https://avatars.mds.yandex.net/i?id=9a36d2e60992b98ef9672725fb632238_l-9099391-images-thumbs&n=13');
+              background-size: cover; 
+              background-repeat: no-repeat;
+              background-attachment: fixed; 
+               background-position: center center;
+               margin:0;
+             }
+             </style>
+    <center>
+        <h2>Моя фотогалерея</h2>
+    </center>
+    <br>
+    <br>
+    <table align="center">
+        <tr>
+            <td>
+                <!--Кнопка смены изоражения влево т.е. назад-->
+                <input type="button" name="left" value="<" onclick="left()"/>
+            </td>
+            <td>
+                <!--Вывести через скрипт изображение из массива с указанными размерами-->
+                <script>
+                document.write("<img id = 'rotatorbutton' src = 'этоя.jpg'" + array[0] + "width = '300' height = '300'/>");
+                </script>
+            </td>
+            <td>
+                   <!--Кнопка смены изоражения вправо т.е. вперёд-->
+                   <input type="button" name="right" value=">" onclick="right()"/>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

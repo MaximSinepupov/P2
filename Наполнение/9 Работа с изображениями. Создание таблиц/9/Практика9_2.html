@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смена изображенй</title>
+</head>
+<body>
+    <script>
+        //переменная а хранит номер первого изображения, её номер 0
+        var a=0;
+        //создаём функцию для смены изображения 
+        function changeImage() {
+            //если номер изображения равен 0, то загружаем первую картинку
+            if (a==0) {
+                document.img.src ='lifeflower.webp';
+                //пересохраняем а на второе изображение под номером 1
+                a=1;
+            }
+            //если номер изображения равен 1 загружаем вторую картинку
+            else {
+                document.img.src='deathflower.webp';
+                //пересохраняем а на первое изображение под номером 0
+                a=0;
+            }
+        }
+    </script>
+    <!--Кнопка Сменить изображение-->
+    <button onClick="changeImage()">Сменить изображение</button>
+    <br>
+    <!--Загружено первое изображение по умолчанию-->
+    <img name="img" src="lifeflower.webp"/>
+</body>
+</html>

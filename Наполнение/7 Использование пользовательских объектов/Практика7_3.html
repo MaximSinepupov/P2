@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function car(name,model,color) { /*конструктор объекта car*/
+this.name = name;
+this.model = model;
+this.color = color;
+        }
+        var myCar = new car;
+        myCar.name = "Жигули";
+        myCar.model = "549";
+        myCar.color = "green";
+        car.prototype.owner = "Иванов"; /*Добавляем новое свойство*/
+        alert(myCar.name + " " + myCar.model + " " + myCar.color + " " + myCar.owner);
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание списка</title>
+</head>
+<body>
+    <p>Нумерованный список</p>
+    <ol id="ordlist">
+    <li>Первый</li>
+    <li>Второй</li>
+    <li>Третий</li>
+    </ol> 
+    <script>
+        // ищем тег ol
+        olist=document.getElementById('ordlist');
+        document.write ('Родительсие элементы тега '+ olist.parentElement.nodeName +'<br>');
+        document.write('Дочерний элемент '+ olist.children[0].nodeName + '<br>');
+        document.write ('Первый дочерний элемент ' + olist.firstElementChild.nodeName + '<br>');
+        document.write ('Последний дочерний элемент ' + olist.lastElementChild.nodeName + '<br>');
+        document.write ('Предыдущий сестринский элемент ' + olist.previousElementSibling.nodeName + '<br>');
+        document.write ('Последубщий сестринский элемент ' + olist.nextElementSibling.nodeName + '<br>');
+    </script>
+</body>
+</html>

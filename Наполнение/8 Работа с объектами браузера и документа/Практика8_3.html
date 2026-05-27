@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Свойства пр8_4</title>
+</head>
+<body>
+    <input type="button" value="Кнопка">
+    <p id="text">Я меняю цвет</p>
+    <script>
+        var par=document.body.firstElementChild;
+        par.onmousedown=function() {
+            this.style.background='red';
+        };
+        par.onmouseup=function() {
+            this.style.background='transparent';
+        };
+        par.onmouseover=function() {
+            this.style.background='green';
+        };
+        par.onmouseout=function() {
+            this.style.background='transparent';
+        };
+        var par1=document.getElementById('text');
+        par1.onmousedown=function() {
+            this.style.background='blue';
+        };
+        par1.onmouseup=function() {
+            this.style.background='transparent';
+        };
+        par1.onmouseover=function() {
+            this.style.background='orange';
+        };
+        par1.onmouseout=function() {
+            this.style.background='transparent';
+        };
+    </script>
+</body>
+</html>

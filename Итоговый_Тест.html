@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест</title>
+</head>
+<body>
+    <style>
+        body{
+          background-image: url('https://staticdelivery.nexusmods.com/images/110/3329441-1325274963.jpg');
+	  background-size: cover; 
+	  background-repeat: no-repeat;
+	  background-attachment: fixed; 
+       background-position: center center;
+       margin:0;
+       
+     }
+     form {
+        color:rgb(255, 255, 255);
+     }
+    </style>
+    <script>
+        function Ok() {
+            var Elem="Фамилия: " + document.f.Family.value + "\nИмя: " + document.f.Name.value + "\nГруппа: " + document.f.Group.value;
+            var A = new Array(document.f.t1, document.f.t2, document.f.t3, document.f.t4, document.f.s1, document.f.s2, document.f.s3, document.f.s4, document.f.t5, document.f.t6, document.f.t7, document.f.t8, document.f.t9, document.f.t10, document.f.t11, document.f.t12, document.f.t13, document.f.t14,
+             document.f.t15, document.f.t16, document.f.t17, document.f.t18, document.f.s5, document.f.s6, document.f.s7, document.f.s8, document.f.s9, document.f.t19, document.f.t20, document.f.t21, document.f.t22, document.f.t23, document.f.t24, document.f.t25, document.f.t26, document.f.t27, document.f.t28);
+            var Res=0;
+            for (i in A) {
+                if (A[i].checked) Res = Res + parseInt(A[i].value);
+            }
+            switch (Res){
+                case 11: alert(Elem + "\nВаша отметка - отлично.");
+                break;
+                case 10: alert(Elem + "\nВаша отметка - хорошо.");
+                break;
+                case 9: alert(Elem + "\nВаша отметка - хорошо.");
+                break;
+                case 8: alert(Elem + "\nВаша отметка - хорошо.");
+                break;
+                case 7: alert(Elem + "\nВаша отметка - удовлетворительно.");
+                break;
+                case 6: alert(Elem + "\nВаша отметка - удовлетворительно.");
+                break;
+                case 5: alert(Elem + "\nВаша отметка - удовлетворительно.");
+                break;
+                case 4: alert(Elem + "\nВаша отметка - неудовлетворительно.");
+                break;
+                case 3: alert(Elem + "\nВаша отметка - неудовлетворительно.");
+                break;
+                case 2: alert(Elem + "\nВаша отметка - неудовлетворительно.");
+                break;
+                case 1: alert(Elem + "\nВаша отметка - неудовлетворительно.");
+                break;
+                case 0: alert(Elem + "\nВаша отметка - неудовлетворительно.");
+            }
+        }
+    </script>
+<form name="f">
+    <h2>Введите свои данные:</h2>
+    <table>
+        <tr><td><b>Фамилия:</b></td>
+            <td><input type="text" name="Family" size="20"
+            onblur="this.value=this.value.charAt(0).toUpperCase()+this.value.slice(1)"></td></tr>
+            <tr><td><b>Имя:</b></td>
+                <td><input type="text" name="Name" size="20"
+                onblur="this.value=this.value.charAt(0).toUpperCase()+this.value.slice(1)"></td></tr>
+                <tr><td><b>Группа:</b></td>
+                    <td>
+                        <select name="Group" size="1">
+                            <option value="1а">1а</option>
+                            <option value="1б">1б</option>
+                            <option value="1в">1в</option>
+                            <option value="1г">1г</option>
+                            <option value="2а">2а</option>
+                            <option value="2б">2б</option>
+                            <option value="2г">2г</option>
+                            <option value="2ж">2ж</option>
+                            <option value="2ю">2ю</option>
+                            <option value="3а">3а</option>
+                            <option value="3б">3б</option>
+                            <option value="3г">3г</option>
+                            <option value="4а">4а</option>
+                            <option value="4б">4б</option>
+                            <option value="4г">4г</option>
+                            <option value="4ж">4ж</option>
+                            <option value="5г">5г</option>
+                            <option value="5ж">5ж</option>
+                        </select>
+                    </td></tr>
+    </table>
+    <p align="center">
+    <font size="5"><b>Тест</b></font>
+    </p>
+    <font size="4">1. <b>Какой метод реализует объединение всех элементов массива в одну строку?</b><br></font>
+    <font size="3">
+        <input type="radio" name="a1" id="t1" value="0">reserve()<br>
+        <input type="radio" name="a1" id="t2" value="0">sort()<br>
+        <input type="radio" name="a1" id="t3" value="1">join()<br>
+        <input type="radio" name="a1" id="t4" value="0">concat()<br>
+        <br><br>
+        <font size="4">2. <b>Какие методы позволяют организовать ввод информации?</b><br></font>
+        <font size="3">
+            <input type="checkbox" name="a2" id="s1" value="0">alert<br>
+            <input type="checkbox" name="a2" id="s2" value="0">window.open<br>
+            <input type="checkbox" name="a2" id="s3" value="1">prompt<br>
+            <input type="checkbox" name="a2" id="s4" value="0">document.write<br>
+            <br><br>
+            <font size="4">3.<i>Напишите полным ответом </i><b>Представление документа в виде дерева тегов, доступное для изменения через JavaScript - это...</b></font><br>
+            <font size="3">
+                <input type="radio" name="a3" id="t5" value="1">объектная модель документа<br>
+                <input type="radio" name="a3" id="t6" value="0">объектная модель браузера<br>
+                <br><br>
+                <font size="4">4. <b>Объектная модель браузера называется?</b><br></font>
+    <font size="3">
+        <input type="radio" name="a4" id="t7" value="0">DOM<br>
+        <input type="radio" name="a4" id="t8" value="1">BOM<br>
+        <input type="radio" name="a4" id="t9" value="0">Window<br>
+        <input type="radio" name="a4" id="t10" value="0">URL<br>
+        <br><br>
+        <font size="4">5. <b>Объект navigator содержит информацию о...</b><br></font>
+        <font size="3">
+            <input type="radio" name="a5" id="t11" value="0">истоии браузера<br>
+            <input type="radio" name="a5" id="t12" value="0">разрешении экрана<br>
+            <input type="radio" name="a5" id="t13" value="0">адресе строки<br>
+            <input type="radio" name="a5" id="t14" value="1">web-браузере пользователя<br>
+            <br><br>
+            <font size="4">6. <b>Событие - это...</b><br></font>
+            <font size="3">
+                <input type="radio" name="a6" id="t15" value="1">определённое действие пользователя или самого браузера<br>
+                <input type="radio" name="a6" id="t16" value="0">применение эффектов<br>
+                <input type="radio" name="a6" id="t17" value="0">действие при нажатии на Enter<br>
+                <input type="radio" name="a6" id="t18" value="0">прогрузка web-страницы в браузере<br>
+                <br><br>
+                <font size="4">7. <b>Выберите типы циклов:</b><br></font>
+            <font size="3">
+                <input type="checkbox" name="a7" id="s5" value="0">цикл begin...end<br>
+                <input type="checkbox" name="a7" id="s6" value="1">цикл for...<br>
+                <input type="checkbox" name="a7" id="s7" value="1">цикл do...while<br>
+                <input type="checkbox" name="a7" id="s8" value="0">цикл if...else<br>
+                <input type="checkbox" name="a7" id="s9" value="0">цикл then...<br>
+                <br><br>
+                <font size="4">8. <b>Какой синтаксис используется для шаблонных строк?</b><br></font>
+                <font size="3">
+                    <input type="radio" name="a8" id="t19" value="0">/*строка*/<br>
+                    <input type="radio" name="a8" id="t20" value="0">[строка]<br>
+                    <input type="radio" name="a8" id="t21" value="0">+|строка|<br>
+                    <input type="radio" name="a8" id="t22" value="1">${строка}<br>
+                    <br><br>
+                    <font size="4">9. <b>Какой метод используется для получения месяца?</b><br></font>
+                    <font size="3">
+                        <input type="radio" name="a9" id="t23" value="0">getDay<br>
+                        <input type="radio" name="a9" id="t24" value="1">getMonth<br>
+                        <input type="radio" name="a9" id="t25" value="0">getFullMonth<br>
+                        <input type="radio" name="a9" id="t26" value="0">getTomorrow<br>
+                        <br><br>
+                        <font size="4">10. <b>Веб-программирование - это...</b><br></font>
+                        <font size="3">
+                            <input type="radio" name="a10" id="t27" value="1">раздел программирования, ориентированный на разработку веб-приложений.<br>
+                            <input type="radio" name="a10" id="t28" value="0">услуга по размещению сайтов, на специализированных серверах и обеспечения доступа к ним через сеть Интернет.<br>
+                            <br><br>
+                <p align="center">
+                    <input onclick="Ok()" type="button" value="Результат тестирования">
+                    <input type="reset" name="reset" value="Сброс">
+                </form>
+</body>
+</html>

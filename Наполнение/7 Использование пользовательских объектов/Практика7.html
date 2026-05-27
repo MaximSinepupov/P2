@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        worker=new Object();
+        worker.name="Олег";
+        worker["dep"]="Инф.технологии";
+        worker.tel=89009876543;
+        for (var x in worker){
+        document.write(worker[x]+" ");
+        }
+    </script>
+</body>
+</html>

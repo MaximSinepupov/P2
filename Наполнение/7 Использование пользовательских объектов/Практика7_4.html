@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function car (color, speed, creator) {
+            this.color = color;
+            this.speed = speed;
+            this.creator = creator;
+        }
+        var newCar = new car;
+        newCar.color = "black";
+        newCar.speed = "120";
+        newCar.creator = "CARIndustry";
+        alert(newCar.color);
+        function moto (color, speed, creator) {
+            this.color = color;
+            this.speed = speed;
+            this.creator = creator;
+        }
+        var newMoto = new moto;
+        newMoto.color = "red";
+        newMoto.speed = "150";
+        newMoto.creator = "MOTOStar"
+        alert(newMoto.creator);
+    </script>
+</body>
+</html>
